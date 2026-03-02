@@ -38,3 +38,5 @@ Notes
 This script prints a single snapshot of the current system state.
 
 The “Top 5 processes” lists will show processes running on the Linux machine where the script is executed (or inside the container when using Docker).# server-performance-stats
+
+https://roadmap.sh/projects/server-stats
